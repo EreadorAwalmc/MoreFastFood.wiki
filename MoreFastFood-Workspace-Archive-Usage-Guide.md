@@ -13,7 +13,7 @@
 
 ### ⚠️重要注意事项
 1. 请勿直接在压缩包内操作文件，必须先解压；
-2. `build`、`.gradle`、`run` 等缓存目录未剔除，如果你需要直接编译，请先删除`build`、`.gradle`、`run` 等缓存目录，随后使用MCreator内置构建功能自动生成依赖缓存；
+2. `build`、`.gradle`、`run` 等缓存目录已清理移除，首次构建模组时，MCreator 将自动生成所需依赖缓存；
 3. 修改并二次分发时，必须遵守 **CC-BY-SA 4.0** 许可协议。
 
 ---
@@ -31,7 +31,7 @@ It includes project definitions, Java source code and all texture assets, licens
 
 ### ⚠️Notice
 1. Do NOT edit files directly inside the zip archive, extraction is mandatory;
-2. Cache folders such as `build`, `.gradle` and `run` are retained. If you intend to compile the mod, please delete `build`, `.gradle`, `run` cache folders first, then use the build function inside MCreator to regenerate dependencies and cache automatically.
+2. Cache folders such as `build`, `.gradle` and `run` have been removed. MCreator will automatically generate required dependencies and cache on the first mod build.
 3. Any redistribution and modification must comply with **CC-BY-SA 4.0 License**.
 
 ---
