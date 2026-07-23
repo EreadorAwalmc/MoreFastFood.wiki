@@ -8,7 +8,10 @@ MoreFastFood is a food expansion mod made with MCreator for Minecraft 1.12.2 For
 This mod adds french fries, raw hamburger, hamburger, raw chicken nugget, chicken nugget, with corresponding food-eating mechanics.
 
 ## 📦 资源链接 / Resources
-- 模组发布页（Modrinth）：【后续填入链接】
+* 模组发布页
+  * CurseForge:[https://www.curseforge.com/minecraft/mc-mods/awalmcs-more-fastfood](Awalmc's More Fast Food)
+  * Modrinth:审核中Under Review
+
 - MCreator工程压缩包使用指南：[Workspace Archive Usage Guide](https://github.com/EreadorAwalmc/MoreFastFood/wiki/MoreFastFood-Workspace-Archive-Usage-Guide)
 
 ## 📜 开源协议 / License
