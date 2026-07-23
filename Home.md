@@ -2,6 +2,7 @@
 欢迎来到 MoreFastFood（更多快餐）模组维基！
 
 ⚠️ Not to be confused with other similarly named mods. This project is fully independent original work.
+
 ⚠️ 请勿与名称近似的其他模组混淆，本项目为完全独立原创作品。
 
 MoreFastFood 是一款基于 Minecraft 1.12.2 Forge、使用 MCreator 制作的食物拓展模组。
