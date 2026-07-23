@@ -2,7 +2,7 @@
 欢迎来到 MoreFastFood（更多快餐）模组维基！
 
 MoreFastFood 是一款基于 Minecraft 1.12.2 Forge、使用 MCreator 制作的食物拓展模组。
-模组新增薯条、生汉堡、熟汉堡、生鸡块、熟鸡块以及配套食用事件机制。
+模组新增薯条、生汉堡、汉堡、生鸡块、鸡块以及配套食用事件机制。
 
 MoreFastFood is a food expansion mod made with MCreator for Minecraft 1.12.2 Forge.
 This mod adds french fries, raw hamburger, hamburger, raw chicken nugget, chicken nugget, with corresponding food-eating mechanics.
