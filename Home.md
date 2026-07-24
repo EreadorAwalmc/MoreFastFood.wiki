@@ -13,13 +13,6 @@ MoreFastFood is a food expansion mod built with MCreator for Minecraft 1.12.2 Fo
 - 以上物品完整中文本地化将在 **V1.1.1** 更新完成
 - Full Chinese translation for these items will be available in **V1.1.1**
 
-## 📦 当前版本状态 | Version Status
-V1.0.0 审核通过，可正常下载。
-V1.1.0 正在CurseForge审核中。
-
-V1.0.0 has passed review and available for download.
-V1.1.0 is currently under CurseForge review.
-
 ## 🧾 物品一览 | Item List
 ### V1.0.0
 - Raw Hamburger 生汉堡
